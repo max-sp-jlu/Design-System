@@ -2507,3 +2507,4 @@ Until then the git path carries us; keep the README's git section first.
 | **0–4** *(done, before the extraction)* | Token layering, core components, full app migration, theming, governance + enforcement tooling. |
 | **5 — Extraction** *(done: v0.1.0, this repo)* | Tokens + component lib + eslint plugin extracted to `@ki4jlu/design-system`, published via GitHub Packages, documented with Storybook. |
 | 6 — Growth *(ongoing)* | Components and layouts as JustRAG needs them; the design system keeps only what JustRAG uses. Open: automated visual regression (§4) and publishing to npmjs.com (§7). Style Dictionary only if non-Tailwind targets appear. |
+
